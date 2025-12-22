@@ -1,7 +1,8 @@
 *{
     box-sizing: border-box;
-    border: 1px solid aquamarine;
+    /* border: 1px solid greenyellow; */
 }
+
 html, body{
     margin: 0px;
     padding: 0px;
@@ -14,9 +15,14 @@ body{
     flex-direction: column;
     align-items: center;
 }
+
 .page{
     max-width: 800px;
     padding: 16px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
 
 .todo-card{
@@ -26,20 +32,61 @@ body{
     justify-content: space-between;
     align-items: center;
     gap: 4px;
+  
 }
 
-
-.detail-btn{
-    background-color: aquamarine;
+/* .detail-btn{
+    background-color: white;
     border: 1px solid black;
     border-radius: 50%;
     font-size: x-large;
-    width: 30px ;
+    width: 30px;
     height: 30px;
-    line-height: 10px ;
+    line-height: 10px;
+} */
+
+/* .detail-btn:hover{
+    background-color: black;
+    color: white;
+} */
+
+.action{
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 50%;
+    font-size: x-large;
+    min-width: 30px;
+    min-height: 30px;
+    text-decoration: none;
+    color: black;
+    line-height: 30px;
+    text-align: center;
+    display: inline-block;
 }
 
-.detail-btn:hover{
-    background-color: aquamarine;
-    color: aquamarine;
+.action:hover{
+    background-color: black;
+    color: white;
+}
+
+.sort-btn{
+    padding: 8px;
+    border-radius: 30px;
+    background-color: white;
+}
+
+.colored-dot{
+    min-height: 30px;
+    min-width: 30px;
+    border-radius: 50%;
+}
+
+.color-and-title{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.actions-container{
+    display: flex;
+    justify-content: flex-end;
 }

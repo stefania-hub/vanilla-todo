@@ -3,22 +3,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>todos app</title>
+    <title>todo app</title>
     <link rel="stylesheet" href="./detail-style.css">
 </head>
 <body>
     <div class="page">
         <header>
-            <a class back-link href="./">⍃</a>
-         <h1 id="todo-title">sono il dettaglio</h1>
-         </header>
-         <main>
-
-         </main>
+            <a class="back-link" href="./">🠈</a>
+            <h1 id="todo-title"></h1>
+            <div class="colored-dot" id="todo-color"></div>
+        </header>
+        <main>
+            <div class="detail-info">
+                <span id="todo-description"></span>
+            </div>
+            <div class="detail-info">
+                <b>Data di creazione: </b>
+                <span id="todo-creation-date"></span>
+            </div>
+            <div class="detail-info">
+                <b>Data di scadenza: </b>
+                <span id="todo-end-date"></span>
+            </div>
+            <!-- <div class="detail-info">
+                <span id="todo-color"></span>
+            </div> -->
+            <div class="detail-info">
+                <b>Stato: </b>
+                <span id="todo-done"></span>
+            </div>
+            <div>
+                <button onclick="deleteTodoAndRedirect()">Elimina</button>
+            </div>                        
+        </main>
 
     </div>
-   
-    
 </body>
 <script src="./todo-service.js"></script>
 <script src="./detail-script.js"></script>
